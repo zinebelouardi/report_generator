@@ -1,7 +1,7 @@
 ---
 # X-Ray Report Generator
 
-This repository contains the code for the `hajar001/xray_report_generator` model, which is designed to generate medical reports from X-ray images.
+This repository contains the code for the `xray_report_generator` model, which is designed to generate medical reports from X-ray images.
 
 ---
 
@@ -11,12 +11,9 @@ To test the model and generate reports locally, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/HajarHAMDOUCH01/report_generator
+    git clone  https://github.com/zinebelouardi/report_generator
     cd report_generator 
     ```
-
-2.  **Download Model Weights:**
-    You can download the necessary model weights from the Hugging Face repository: [LINK_TO_HUGGING_FACE_REPO](https://huggingface.co/hajar001/xray_report_generator)
 
 3.  **Place Weights in Configuration:**
     After downloading the weights, update their paths in the `configs.constants.py` file within this repository.
